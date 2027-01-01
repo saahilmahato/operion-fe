@@ -35,7 +35,7 @@ export function LoginPage() {
 
             try {
                 await login({ identifier, password });
-                navigate("/dashboard");
+                navigate("/dashboard/projects");
                 return { error: "" };
             } catch (error) {
                 return {

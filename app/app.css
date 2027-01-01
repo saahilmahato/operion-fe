@@ -21,6 +21,18 @@
     --ui-shadow-sm: 0 1px 2px rgb(16 24 40 / 0.06);
     --ui-shadow-md: 0 4px 12px rgb(16 24 40 / 0.08);
     --ui-focus-ring: 0 0 0 3px rgb(31 111 235 / 0.2);
+
+    /* Sidebar */
+    --ui-sidebar: #172438;
+    --ui-sidebar-hover: #22344b;
+    --ui-sidebar-active: #263e61;
+    --ui-sidebar-border: #34445a;
+
+    --ui-sidebar-text: #e2e8f0;
+    --ui-sidebar-text-muted: #c3d0df;
+    --ui-sidebar-text-subtle: #91a4bd;
+
+    --ui-sidebar-accent: #60a5fa;
 }
 
 /* Tailwind utilities: bg-canvas, text-text-muted, border-border, etc. */
@@ -43,6 +55,15 @@
     --font-mono: var(--ui-font-mono);
     --shadow-panel: var(--ui-shadow-sm);
     --shadow-elevated: var(--ui-shadow-md);
+
+    --color-sidebar: var(--ui-sidebar);
+    --color-sidebar-hover: var(--ui-sidebar-hover);
+    --color-sidebar-active: var(--ui-sidebar-active);
+    --color-sidebar-border: var(--ui-sidebar-border);
+    --color-sidebar-text: var(--ui-sidebar-text);
+    --color-sidebar-text-muted: var(--ui-sidebar-text-muted);
+    --color-sidebar-text-subtle: var(--ui-sidebar-text-subtle);
+    --color-sidebar-accent: var(--ui-sidebar-accent);
 }
 
 html,
